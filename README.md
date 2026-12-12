@@ -14,4 +14,4 @@ overlay and the Ubuntu 26.04 packaging.
 The patches maintained in `dde-overlay` are already merged here, and the tree
 contains no `debian/` directory.  Debian packaging lives in
 `ubuntu-dde/packages/dde-session/debian/`.  When the upstream project shipped
-its own README it is preserved as `README.upstream.md`.
+its own README it is preserved as `README.upstream.md`; localized upstream README files are preserved as `README.upstream.<locale>.md`.
