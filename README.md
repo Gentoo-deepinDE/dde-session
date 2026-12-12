@@ -1,17 +1,15 @@
 # dde-session
 
-Shared, build-ready source snapshot for the DDE 6.3 desktop.
+Shared, distribution-neutral source snapshot for the two packaging targets:
 
-Upstream project: https://github.com/linuxdeepin/dde-session
+- Gentoo overlay: https://github.com/Gentoo-deepinDE/dde-overlay
+- Ubuntu 26.04 packaging: https://github.com/Gentoo-deepinDE/ubuntu-dde
 
-This repository is **not** the upstream project page.  It exists so the same
-source tree can be consumed by both targets of this project: the Gentoo
-overlay and the Ubuntu 26.04 packaging.
+The overlay is the source of truth for versions, patches and build
+decisions.  This tree contains the build-ready source without Debian
+packaging; the `debian/` directory lives in
+`ubuntu-dde/packages/dde-session`.  Upstream README files are kept as
+`README.upstream*.md`.
 
-- Gentoo: https://github.com/Gentoo-deepinDE/dde-overlay
-- Ubuntu 26.04: https://github.com/Gentoo-deepinDE/ubuntu-dde
-
-The patches maintained in `dde-overlay` are already merged here, and the tree
-contains no `debian/` directory.  Debian packaging lives in
-`ubuntu-dde/packages/dde-session/debian/`.  When the upstream project shipped
-its own README it is preserved as `README.upstream.md`; localized upstream README files are preserved as `README.upstream.<locale>.md`.
+Upstream: https://github.com/linuxdeepin/dde-session
+Snapshot: 6.3.0
