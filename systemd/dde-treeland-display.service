@@ -1,0 +1,21 @@
+[Unit]
+Description=DDE Display1 compatibility bridge for Treeland
+CollectMode=inactive-or-failed
+
+# Only needed on the Treeland Wayland session.  X11 uses the display module
+# in dde-session-daemon, which exports the same session D-Bus service.
+ConditionEnvironment=DDE_CURRENT_COMPOSITOR=TreeLand
+ConditionEnvironment=XDG_SESSION_TYPE=wayland
+
+Requisite=dde-session-pre.target
+After=dde-session-pre.target
+
+PartOf=dde-session-core.target
+Before=dde-session-core.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/dde-treeland-display
+Restart=on-failure
+RestartSec=1s
+Slice=session.slice

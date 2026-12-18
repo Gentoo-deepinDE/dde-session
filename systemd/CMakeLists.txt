@@ -22,6 +22,7 @@ set(SERVICES
     ${CMAKE_CURRENT_BINARY_DIR}/dde-keyring.service
     dde-session-shutdown.target
     dde-session.target
+    dde-treeland-display.service
 )
 install(FILES ${SERVICES} DESTINATION lib/systemd/user/)
 
@@ -54,6 +55,7 @@ install_symlink(dde-session@x11.service dde-session-pre.target.wants)
 install_symlink(dde-quick-login@x11.service dde-session-pre.target.wants)
 install_symlink(dde-shell@DDE.service dde-session-core.target.wants)
 install_symlink(dde-shell-plugin@org.deepin.ds.desktop.service dde-session-core.target.wants)
+install_symlink(dde-treeland-display.service dde-session-core.target.wants)
 install_symlink(dde-lock.service dde-session-initialized.target.wants)
 install_symlink(dde-polkit-agent.service dde-session-initialized.target.wants)
 

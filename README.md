@@ -12,4 +12,4 @@ packaging; the `debian/` directory lives in
 `README.upstream*.md`.
 
 Upstream: https://github.com/linuxdeepin/dde-session
-Snapshot: 6.3.1
+Snapshot: 6.3.1-r1 (Treeland session Display1 bridge for quick settings)
